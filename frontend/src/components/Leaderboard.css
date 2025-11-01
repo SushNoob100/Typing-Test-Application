@@ -1,0 +1,97 @@
+.leaderboard {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.leaderboard h2 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 30px;
+}
+
+.leaderboard-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.leaderboard-table th,
+.leaderboard-table td {
+  padding: 15px;
+  text-align: left;
+  border-bottom: 1px solid #dee2e6;
+}
+
+.leaderboard-table th {
+  background-color: #f8f9fa;
+  font-weight: bold;
+  color: #333;
+}
+
+.leaderboard-table tr:nth-child(even) {
+  background-color: #f8f9fa;
+}
+
+.leaderboard-table tr:hover {
+  background-color: #e9ecef;
+}
+
+.rank {
+  font-weight: bold;
+  width: 60px;
+}
+
+.rank-1 {
+  color: #ffd700;
+}
+
+.rank-2 {
+  color: #c0c0c0;
+}
+
+.rank-3 {
+  color: #cd7f32;
+}
+
+.user-name {
+  font-weight: bold;
+  color: #007bff;
+}
+
+.wpm {
+  font-weight: bold;
+  color: #28a745;
+}
+
+.accuracy {
+  color: #6c757d;
+}
+
+.time-taken {
+  color: #6c757d;
+}
+
+.date {
+  color: #6c757d;
+  font-size: 0.9rem;
+}
+
+.loading {
+  text-align: center;
+  padding: 40px;
+  color: #666;
+}
+
+.error {
+  text-align: center;
+  padding: 40px;
+  color: #dc3545;
+  background-color: #f8d7da;
+  border: 1px solid #f5c6cb;
+  border-radius: 8px;
+  margin: 20px 0;
+}
